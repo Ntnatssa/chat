@@ -20,24 +20,27 @@ defineProps({
 
 <style scoped>
 .message {
-    max-width: 100%;
+    max-width: 85%; /* Ajustado para não ocupar a tela toda */
     padding: 10px 14px;
-    border-radius: 12px;
-    margin-bottom: 10px;
-    font-size: 14px;
-    animation: fadeIn 0.3s ease;
+    border-radius: 15px;
+    margin-bottom: 8px;
+    font-size: 15px; /* 16px é melhor para leitura mobile */
+    line-height: 1.4;
+    word-wrap: break-word; /* Evita que palavras grandes quebrem o layout */
 }
 
 .bot {
-    background: var(--border-color); /* Cinza claro no light, grafite no dark */
+    background: var(--border-color);
     color: var(--text-main);
     align-self: flex-start;
+    border-bottom-left-radius: 4px; /* Estilo WhatsApp/Telegram */
 }
 
 .user {
-    background: #2563eb; /* Azul padrão para o usuário */
+    background: #2563eb;
     color: white;
     align-self: flex-end;
+    border-bottom-right-radius: 4px;
 }
 
 @keyframes fadeIn {

@@ -76,13 +76,6 @@
   </template>
 
   <style>
-  .layout {
-    display: flex;
-    height: 100vh;
-    background: #f3f4f6;
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  }
-
   /* SIDEBAR */
 .layout {
   display: flex;
@@ -125,6 +118,7 @@
   display: flex;
   flex-direction: column;
   min-width: 0; /* Evita que o flex quebre layout */
+  width: 100%;
 }
 
 .header-info {
@@ -143,11 +137,12 @@
 }
 
 /* AJUSTES MOBILE (Telas menores que 768px) */
-@media (max-width: 767px) {
+@media (max-width: 768px) {
   .sidebar {
     position: fixed;
     left: -260px; /* Esconde a sidebar para fora da tela */
     height: 100%;
+    display: none;
   }
 
   .sidebar.open {

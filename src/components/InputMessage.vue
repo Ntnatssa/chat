@@ -20,11 +20,13 @@ function handleSend() {
 
 <style scoped>
 .input-area {
-    max-width: 100%;
+    width: 100%;
     display: flex;
-    padding: 15px;
+    align-items: center; /* Alinha verticalmente */
+    padding: 12px 15px;
     background: var(--bg-chat);
     border-top: 1px solid var(--border-color);
+    box-sizing: border-box;
 }
 
 input {
@@ -35,19 +37,31 @@ input {
     background: var(--bg-app);
     color: var(--text-main);
     outline: none;
+    font-size: 16px; /* Evita zoom automático no iPhone */
+    min-width: 0; /* Importante para flex não vazar */
 }
 
 .input-area button {
     margin-left: 10px;
-    padding: 10px 16px;
+    padding: 12px 20px;
     border: none;
-    border-radius: 20px;
+    border-radius: 25px;
     background: #25d366;
     color: white;
+    font-weight: bold;
+    cursor: pointer;
+    flex-shrink: 0; /* Impede o botão de amassar */
 }
 
 button:hover {
     background: #1d4ed8;
+}
+
+@media (max-width: 400px) {
+    .input-area button {
+        padding: 12px 15px;
+        font-size: 14px;
+    }
 }
 
 :deep(.dark) .input-area {
