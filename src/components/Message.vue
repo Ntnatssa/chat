@@ -20,7 +20,7 @@ defineProps({
 
 <style scoped>
 .message {
-    max-width: 60%;
+    max-width: 100%;
     padding: 10px 14px;
     border-radius: 12px;
     margin-bottom: 10px;

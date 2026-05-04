@@ -20,6 +20,7 @@ function handleSend() {
 
 <style scoped>
 .input-area {
+    max-width: 100%;
     display: flex;
     padding: 15px;
     background: var(--bg-chat);
