@@ -1,0 +1,23 @@
+:root {
+  /* Cores Tema Claro */
+  --bg-app: #f3f4f6;
+  --bg-chat: #ffffff;
+  --text-main: #111827;
+  --border-color: #e5e7eb;
+}
+
+.dark {
+  /* Cores Tema Escuro */
+  --bg-app: #0f172a;
+  --bg-chat: #1e293b;
+  --text-main: #f9fafb;
+  --border-color: #334155;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  transition: background-color 0.3s ease;
+}
